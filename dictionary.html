@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Словник - Kanji Visualizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="main-header">
+        <div class="logo-container">
+            <img src="images/logo.png" alt="KV Logo" class="logo-img">
+            <div class="logo-text"><strong>KV</strong><br><span>Kanji Visualizer</span></div>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">ГОЛОВНА</a></li>
+                <li><a href="dictionary.html" class="active">СЛОВНИК КАНДЗІ</a></li>
+                <li><a href="profile.html">МІЙ ПРОГРЕС</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-outline">ВХІД</a>
+            <a href="register.html" class="btn btn-filled">РЕЄСТРАЦІЯ</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Словник ієрогліфів</h1>
+
+        <section class="dictionary-intro clearfix">
+            <div class="float-left-content">
+                <img src="images/kanji-sample.png" alt="Зразок кандзі" style="width:100%">
+                <p style="text-align:center; font-size:10px; margin-top:5px;">Приклад: 語 (мова)</p>
+            </div>
+            <p>Перетворіть складний процес запам’ятовування кандзі на творчий процес створення візуальних асоціацій. У нашому словнику ви знайдете базу ієрогліфів із їхніми значеннями, читаннями та порядком написання.</p>
+        </section>
+
+        <section class="search-section">
+            <form class="filter-form">
+                <input type="text" placeholder="Пошук за значенням (напр. дерево)..." name="search">
+                <select name="level">
+                    <option value="all">Усі рівні JLPT</option>
+                    <option value="n5">N5 (Початковий)</option>
+                    <option value="n4">N4 (Базовий)</option>
+                </select>
+                <button type="submit" class="btn btn-filled">Шукати</button>
+            </form>
+        </section>
+
+        <aside class="sidebar">
+            <h3>Популярні категорії:</h3>
+            <ul class="bullet-list">
+                <li>Природа (木, 火, 水)</li>
+                <li>Числа (一, 二, 三)</li>
+                <li>Дії (行, 来, 食)</li>
+            </ul>
+        </aside>
+
+        <table class="kanji-table">
+            <thead>
+                <tr>
+                    <th>Кандзі</th>
+                    <th>Значення</th>
+                    <th>Читання</th>
+                    <th>Рівень</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>木</td>
+                    <td>Дерево</td>
+                    <td>MOKU / ki</td>
+                    <td>N5</td>
+                </tr>
+                <tr>
+                    <td>火</td>
+                    <td>Вогонь</td>
+                    <td>KA / hi</td>
+                    <td>N5</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <section class="interactive-map">
+    <h3>Інтерактивна структура знаку 微 (дрібний):</h3>
+    <img src="images/kanji-structure.png" alt="Структура кандзі 微" usemap="#kanjimap" width="250" height="220" style="border: 1px solid #ddd; border-radius: 10px;">
+    
+    <map name="kanjimap">
+        <area shape="rect" coords="0,0,75,220" alt="Радикал 彳 (Крок)" href="#radical-step" title="彳 (Крок)">
+        
+        <area shape="rect" coords="80,0,165,100" alt="Радикал 山 (Гора)" href="#radical-mountain" title="山 (Гора)">
+        
+        <area shape="rect" coords="80,105,165,220" alt="Радикал 兀 (Основа)" href="#radical-base" title="兀 (Основа)">
+        
+        <area shape="rect" coords="170,0,250,220" alt="Радикал 攵 (Дія)" href="#radical-action" title="攵 (Дія)">
+    </map>
+    
+    <p style="font-size: 12px; color: #666; margin-top: 10px;">
+        *Наведіть курсор на різні частини ієрогліфа, щоб побачити підказки (title), або клікніть для переходу.
+    </p>
+</section>
+    </main>
+</body>
+</html>

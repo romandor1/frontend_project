@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Реєстрація - Kanji Visualizer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <h1>Створити акаунт</h1>
+        <form class="register-form">
+            <label>Ваш логін:</label>
+            <input type="text" name="username" placeholder="Введіть нікнейм" required>
+            
+            <label>Пароль:</label>
+            <input type="password" name="password" placeholder="Мін. 6 символів" required>
+            
+            <label>Чому ви вивчаєте японську?</label>
+            <textarea name="motive" rows="3" placeholder="Напишіть коротко про вашу мету..."></textarea>
+            
+            <label>Обрати рівень знань:</label>
+            <select name="current_level">
+                <option value="beginner">Повний новачок</option>
+                <option value="n5">Знаю трохи кандзі (N5)</option>
+                <option value="advanced">Вже вчу граматику</option>
+            </select>
+
+            <label>Завантажити аватар:</label>
+            <input type="file" name="avatar" class="file-input">
+            
+            <button type="submit" class="btn btn-filled">ЗАРЕЄСТРУВАТИСЯ</button>
+        </form>
+        <p style="text-align:center; margin-top:15px; font-size:13px;">
+            <a href="index.html" style="color: #c94c4c;">Повернутися на головну</a>
+        </p>
+    </div>
+</body>
+</html>
