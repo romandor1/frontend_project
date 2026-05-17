@@ -1,0 +1,111 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background-color: #faf9f5; color: #333; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+#main-header { 
+    background: #fff; display: flex; justify-content: space-between; align-items: center;
+    padding: 15px 40px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+.logo-container { display: flex; align-items: center; gap: 10px; }
+.logo-img { width: 45px; }
+.logo-text { font-size: 14px; line-height: 1.2; }
+.logo-text strong { font-size: 18px; font-weight: 700; color: #333; }
+.main-nav ul { display: flex; list-style: none; gap: 20px; }
+.main-nav a { text-decoration: none; color: #333; font-weight: 600; font-size: 13px; transition: 0.2s; padding-bottom: 5px; cursor: pointer; }
+.main-nav a.active, .main-nav a:hover { color: #c94c4c; border-bottom: 2px solid #c94c4c; }
+
+table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; }
+th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+th { background: #c94c4c; color: #fff; }
+
+.number-list { list-style: decimal; margin-left: 20px; line-height: 1.6; }
+
+.clearfix::after { content: ""; clear: both; display: table; }
+.float-right-box { float: right; width: 250px; margin-left: 20px; margin-bottom: 20px; }
+
+.weather-widget-box {
+    background-color: #fff8eb;
+    border-left: 4px solid #c94c4c;
+    padding: 15px;
+    font-size: 13px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.05);
+    border-radius: 0 8px 8px 0;
+}
+.weather-loader {
+    font-style: italic; color: #666; margin-top: 10px;
+}
+.dark {
+    background-color: #121212;
+    color: #e0e0e0;
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark #main-header {
+    background-color: #1e1e1e;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.dark .logo-text strong, 
+.dark .main-nav a {
+    color: #e0e0e0;
+}
+
+.dark .main-nav a.active, 
+.dark .main-nav a:hover {
+    color: #ff6b6b;
+    border-bottom: 2px solid #ff6b6b;
+}
+
+.dark table {
+    background-color: #1e1e1e;
+}
+
+.dark th {
+    background-color: #b03a3a; 
+    color: #fff;
+}
+
+.dark th, .dark td {
+    border: 1px solid #333;
+}
+
+.dark td {
+    color: #ccc;
+}
+
+.dark input[type="text"],
+.dark input[type="password"],
+.dark input[type="number"] {
+    background-color: #2d2d2d;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+.dark input:disabled {
+    background-color: #1a1a1a;
+    color: #666;
+}
+
+/* Кнопки */
+.dark .btn-filled, .dark button[type="submit"] {
+    background-color: #b03a3a;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.dark .btn-filled:hover, .dark button[type="submit"]:hover {
+    background-color: #c94c4c;
+}
+
+/* Віджет погоди у нічному режимі */
+.dark .weather-widget-box {
+    background-color: #1a1615;
+    border-left: 4px solid #ff6b6b;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.dark .weather-loader {
+    color: #aaa;
+}
