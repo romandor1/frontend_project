@@ -1,9 +1,8 @@
-/* --- Box Model & Reset --- */
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: 'Montserrat', sans-serif; background-color: #faf9f5; }
 .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
 
-/* --- Header & Nav --- */
 #main-header { 
     background: #fff; display: flex; justify-content: space-between; align-items: center;
     padding: 15px 40px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
@@ -17,7 +16,6 @@ body { font-family: 'Montserrat', sans-serif; background-color: #faf9f5; }
 .main-nav a.active, .main-nav a:hover { color: #c94c4c; border-bottom: 2px solid #c94c4c; }
 .auth-buttons { display: flex; gap: 15px; }
 
-/* --- Банер (Hero Section) - ВІДНОВЛЕНО --- */
 .hero-section {
     text-align: center;
     padding: 80px 20px;
@@ -28,14 +26,13 @@ body { font-family: 'Montserrat', sans-serif; background-color: #faf9f5; }
     font-weight: 700;
     margin-bottom: 10px;
 }
-.hero-content h1::first-letter { color: #c94c4c; font-size: 1.2em; } /* Псевдоелемент */
+.hero-content h1::first-letter { color: #c94c4c; font-size: 1.2em; } 
 .hero-content p {
     font-size: 18px;
     color: #555;
     margin-bottom: 30px;
 }
 
-/* --- Кнопки - ВІДНОВЛЕНО --- */
 .btn { padding: 10px 20px; border-radius: 20px; cursor: pointer; text-decoration: none; font-weight: 600; font-size: 12px; display: inline-block; transition: all 0.2s; }
 .btn-filled { background: #c94c4c; color: #fff; border: 1px solid #c94c4c; }
 .btn-filled:hover { background: #a83b3b; }
@@ -52,28 +49,22 @@ body { font-family: 'Montserrat', sans-serif; background-color: #faf9f5; }
 }
 .btn-primary:hover { background-color: #b84343; transform: translateY(-2px); }
 
-/* --- Floating Elements (Вимога №20) --- */
 .clearfix::after { content: ""; clear: both; display: table; }
 .float-left-content { float: left; width: 150px; margin: 0 20px 10px 0; border: 1px solid #ddd; background: #fff; padding: 5px; }
 .float-right-box { float: right; width: 200px; background: #fff8eb; border-left: 4px solid #c94c4c; padding: 15px; margin-left: 20px; }
 .float-left-aside { float: left; width: 220px; padding: 15px; border: 1px dashed #c94c4c; margin-right: 20px; background: #fff; border-radius: 10px;}
 
-/* --- Таблиці (Вимога №16) --- */
 table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; }
 th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
 th { background: #c94c4c; color: #fff; }
 
-/* --- Форми & Inputs (Вимога №17, 18) --- */
 input, select, textarea { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 4px; }
 
-/* --- Селектори (Вимога №25) --- */
 a[href="register.html"] { background-color: #c94c4c; color: white; }
 
-/* --- Списки --- */
 .bullet-list { list-style: disc; margin-left: 20px; }
 .number-list { list-style: decimal; margin-left: 20px; }
 
-/* --- Картки "Як це працює" - ВІДНОВЛЕНО ВИРІВНЮВАННЯ --- */
 .how-it-works {
     text-align: center;
     padding: 60px 20px;
@@ -128,12 +119,12 @@ a[href="register.html"] { background-color: #c94c4c; color: white; }
 }
 .auth-container {
     width: 100%;
-    max-width: 400px; /* Обмежуємо ширину форми */
-    margin: 80px auto; /* Центруємо по горизонталі та робимо відступ зверху */
-    background: #ffffff; /* Білий фон картки */
-    padding: 40px; /* Внутрішні відступи */
-    border-radius: 15px; /* Заокруглені кути */
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05); /* М'яка тінь для об'єму */
+    max-width: 400px; 
+    margin: 80px auto; 
+    background: #ffffff;
+    padding: 40px; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
     border: 1px solid #f2ead3;
 }
 
@@ -153,7 +144,6 @@ a[href="register.html"] { background-color: #c94c4c; color: white; }
     color: #555;
 }
 
-/* Робимо інпути трохи вищими та акуратнішими */
 .register-form input, 
 .register-form select, 
 .register-form textarea {
@@ -167,10 +157,9 @@ a[href="register.html"] { background-color: #c94c4c; color: white; }
 
 .register-form input:focus {
     outline: none;
-    border-color: #c94c4c; /* Підсвічування поля при вводі */
+    border-color: #c94c4c;
 }
 
-/* Розтягуємо кнопку на всю ширину картки */
 .register-form .btn {
     width: 100%;
     margin-top: 25px;
